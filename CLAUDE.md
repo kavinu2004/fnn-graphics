@@ -12,6 +12,7 @@ The weekly Farmers League carousel. See README.md for the build steps.
   - The waiver slide shows the moves processed before that week.
   - The following week's waivers are good material for card jokes (how managers reacted).
 - Trades between managers don't show on the waiver screen. Compare each squad with last week's lineup to catch them. GW11: Rihab got Guéhi and McBurnie from Kavinu for Colwill and Gonzalo, which the user confirmed.
+- The waiver screenshots can miss moves. GW12 squads had free-agent swaps the screen didn't show (Imad, Kavinu, Sandaru). The user wanted them on the slide tagged FA, paired by position when it's ambiguous. Say which pairings you guessed.
 - Don't touch styles/base.css unless the user asks for a visual change. After any CSS change, rebuild gw9.json and diff it against the shipped GW9 PNGs.
 
 ## Card copy
@@ -52,6 +53,7 @@ The weekly Farmers League carousel. See README.md for the build steps.
 - The team that finishes 10th at the end of the season does one big forfeit.
 - Every 6 gameweeks there's a mini forfeit for whoever is last on the forfeit table over that block:
   - GW1–6: run a 10k. Samithu did it.
-  - GW7–12: stare at a wall for an hour. After GW10, Sandaru was last and Imad had climbed from 9th to 6th.
+  - GW7–12: stare at a wall for an hour. Sandaru finished last (confirmed by the user after GW12).
+  - GW13–18: ask the user what the forfeit is.
 - Ask the user for forfeit-table positions. They aren't in the app screenshots, so don't work them out yourself.
 - The forfeit race is good material, especially for the bottom-half cards and near the end of a block.
