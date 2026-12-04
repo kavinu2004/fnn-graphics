@@ -8,6 +8,7 @@ The weekly Farmers League carousel. See README.md for the build steps.
   - Never use image generation for anything with names or numbers. Story-slide background photos are the one exception (see Story slides).
   - Never crop or resize the PNGs afterwards (no sips, no PIL).
 - Copy every number from the user's screenshots. Don't infer or round anything.
+- Label the gameweek by what the app screens say, not the Desktop folder name. "GW14 News" held GW13 data, and the user kept it as GW13.
 - Ask which gameweek the waiver screenshots belong to. GW9 first shipped with GW10's waivers by mistake.
   - The waiver slide shows the moves processed before that week.
   - The following week's waivers are good material for card jokes (how managers reacted).
